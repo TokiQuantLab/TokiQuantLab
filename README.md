@@ -3,10 +3,10 @@
   <img src="./assets/profile-hero.svg" alt="TokiQuantLab / Toki 量化实验室 — Exploring financial markets, AI and next-generation fintech. 探索金融市场、AI 与下一代金融科技。" width="100%">
 </picture>
 
-<h2>About / 关于</h2>
+<h1>TokiQuantLab · Toki 量化实验室</h1>
 
-<p>I'm <strong>Toki</strong>, the creator of <strong>TokiQuantLab</strong>. I explore financial markets, practical AI applications, and next-generation fintech.</p>
-<p>我是 <strong>Toki</strong>，<strong>TokiQuantLab（Toki 量化实验室）</strong> 的创建者。探索金融市场、AI 与下一代金融科技。</p>
+<p>I'm <strong>Toki</strong>, the creator of <strong>TokiQuantLab</strong>. I publish tools and workflows for quantitative finance, financial market research, and MetaTrader 5 trading.</p>
+<p>我是 <strong>Toki</strong>，<strong>TokiQuantLab（Toki 量化实验室）</strong> 的创建者。我发布量化交易工具、金融市场研究与 AI 财经日报。</p>
 
 <h2>Focus / 关注方向</h2>
 
@@ -25,7 +25,9 @@
   </picture>
 </a>
 
-<h3>Toki Finance Daily / 财经日报</h3>
+<h3><a href="https://github.com/TokiQuantLab/toki-finance-daily">Toki Finance Daily / 财经日报</a></h3>
+
+<p><a href="https://daily.tokiquantlab.com/">Read the live daily / 阅读在线日报</a></p>
 
 <p>An open-source AI financial daily briefing workflow. Agent Skills and Python turn financial news, economic calendars, and market data into Chinese daily posters and a research website.</p>
 <p>开源 AI 财经日报项目。结合 Agent Skills 与 Python，整理财经新闻、财经日历和市场数据，生成中文日报长图与完整研究网页。</p>

@@ -32,6 +32,11 @@
 
 <p><code>Python</code> · <code>Agent Skills</code> · <code>HTML/CSS</code></p>
 
+<h3><a href="https://github.com/TokiQuantLab/toki-mt5-trading-assistant">TokiQuantLab EA / MT5 交易助手</a></h3>
+
+<p>An MT5 workspace for charting, batch order entry, hedging, and position management. Download the demo edition from GitHub Releases to try it on an MT5 hedging demo account.</p>
+<p>在 MT5 图表上使用指标和绘图工具，按价格区间分批挂单，集中管理仓位、锁仓和风控。GitHub Releases 提供对冲模式模拟账户体验版。</p>
+
 <h2>Business Collaborations &amp; Suitable Job Opportunities / 商务合作 &amp; 合适的工作机会</h2>
 
 <p>Contact me for brand collaborations, product experiences, or content partnerships. If my work fits your team, I also welcome invitations to discuss a relevant role.</p>

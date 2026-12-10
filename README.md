@@ -53,6 +53,8 @@
 <p>Contact me for brand collaborations, product experiences, or content partnerships. If my work fits your team, I also welcome invitations to discuss a relevant role.</p>
 <p>欢迎联系我洽谈品牌合作、产品体验或内容合作。如果我的作品与能力适合你的团队，也欢迎向我提供合适的工作机会。</p>
 
+<p><strong>电子邮件 / Email</strong> · <a href="mailto:toki.lai@outlook.com">toki.lai@outlook.com</a></p>
+
 <a href="./assets/contact.svg">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/contact-mobile.svg">

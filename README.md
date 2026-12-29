@@ -48,20 +48,6 @@
 
 <p><code>MetaTrader 5</code> · <code>Expert Advisor</code> · <code>Demo Edition</code></p>
 
-<a href="https://github.com/TokiQuantLab/toki-digital-human" aria-label="Open Toki Digital Human Studio / 查看 Toki 数字人工作室">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/digital-human-mobile.svg">
-    <img src="./assets/digital-human.svg" alt="Toki Digital Human Studio / 数字人工作室 — 使用示例档案的创作工作台，选择声音和数字人后输入口播文稿。Studio preview with sample profiles." width="100%">
-  </picture>
-</a>
-
-<h3><a href="https://github.com/TokiQuantLab/toki-digital-human">Toki Digital Human Studio / 数字人工作室</a></h3>
-
-<p>Record a voice sample and a short video once. Reuse them on your own workstation to turn new scripts into WAV narration or lip-synced MP4 videos.</p>
-<p>保存一段录音和出镜视频，换一篇文稿就能在本地生成 WAV 配音或口型同步的 MP4 口播视频。</p>
-
-<p><code>VoxCPM2</code> · <code>HeyGem</code> · <code>Python</code></p>
-
 <h2>Business Collaborations &amp; Suitable Job Opportunities / 商务合作 &amp; 合适的工作机会</h2>
 
 <p>Contact me for brand collaborations, product experiences, or content partnerships. If my work fits your team, I also welcome invitations to discuss a relevant role.</p>

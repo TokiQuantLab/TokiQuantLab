@@ -14,11 +14,11 @@
 <text x="460" y="327" font-size="33" fill="#f4f2e9">工作台示例</text>
 <path d="M460 372 H688 M460 580 H688 M460 785 H688" stroke="#445561"/>
 <text x="460" y="437" font-size="30" font-weight="700" fill="#d8ff3e">VOICE</text>
-<text x="460" y="487" font-size="35" font-weight="700" fill="#f4f2e9">语音合成</text>
-<text x="460" y="538" font-size="33" fill="#bbc9c6">VoxCPM2</text>
-<text x="460" y="645" font-size="30" font-weight="700" fill="#d8ff3e">LIP SYNC</text>
-<text x="460" y="695" font-size="35" font-weight="700" fill="#f4f2e9">口型同步</text>
-<text x="460" y="746" font-size="33" fill="#bbc9c6">HeyGem</text>
+<text x="460" y="487" font-size="35" font-weight="700" fill="#f4f2e9">个性化配音</text>
+<text x="460" y="538" font-size="33" fill="#bbc9c6">本人音色</text>
+<text x="460" y="645" font-size="30" font-weight="700" fill="#d8ff3e">VIDEO</text>
+<text x="460" y="695" font-size="35" font-weight="700" fill="#f4f2e9">数字人口播</text>
+<text x="460" y="746" font-size="33" fill="#bbc9c6">口型同步</text>
 <text x="460" y="851" font-size="30" font-weight="700" fill="#d8ff3e">OUTPUT</text>
 <text x="460" y="901" font-size="35" font-weight="700" fill="#f4f2e9">本地导出</text>
 <text x="460" y="951" font-size="33" fill="#bbc9c6">WAV · MP4</text>

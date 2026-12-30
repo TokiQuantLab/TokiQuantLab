@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="42" height="56" viewBox="0 0 42 56">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
   <title>CSDN</title>
-  <path fill="#0A0C18" d="M0 0h42v56H0z"/>
-  <path stroke="#101321" fill="none" stroke-width=".55" d="M.3 0v56M0 36.25h42"/>
-  <g transform="translate(9 16)" fill="none" stroke="#F3F5FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.6"><path d="M5.2 8.3C2.2 6.5.1 10.7 1.7 13.1c.45.73 1.5 1.4 2.8 1M18.8 8.3c3-1.8 5.1 2.4 3.5 4.8-.45.73-1.5 1.4-2.8 1"/><path d="M13 2c-1 2 .8 1.5 2.35 2.2 3 1.4 4.55 3.95 4.55 7.85 0 5.4-3 9-7.9 9s-7.9-3.6-7.9-9C4.1 7 6.6 3.3 13 2Z"/><circle cx="8.7" cy="11.1" r="2.45"/><circle cx="15.3" cy="11.1" r="2.45"/><path d="M11.2 11h1.6M10.7 17h2.6"/></g></g>
+  <rect x="0" y="0" width="24" height="24" rx="5.45" fill="#E94528"/>
+  <g transform="translate(12 12) scale(0.94) translate(-12 -12)" stroke="#FFF" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.6"><path d="M5.2 8.3C2.2 6.5.1 10.7 1.7 13.1c.45.73 1.5 1.4 2.8 1M18.8 8.3c3-1.8 5.1 2.4 3.5 4.8-.45.73-1.5 1.4-2.8 1"/><path d="M13 2c-1 2 .8 1.5 2.35 2.2 3 1.4 4.55 3.95 4.55 7.85 0 5.4-3 9-7.9 9s-7.9-3.6-7.9-9C4.1 7 6.6 3.3 13 2Z"/><circle cx="8.7" cy="11.1" r="2.45"/><circle cx="15.3" cy="11.1" r="2.45"/><path d="M11.2 11h1.6M10.7 17h2.6"/></g></g>
 </svg>

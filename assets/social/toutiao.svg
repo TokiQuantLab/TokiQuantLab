@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="42" height="56" viewBox="0 0 42 56">
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
   <title>Toutiao · 今日头条</title>
-  <path fill="#0A0C18" d="M0 0h42v56H0z"/>
-  <path stroke="#101321" fill="none" stroke-width=".55" d="M.3 0v56M0 36.25h42"/>
-  <g transform="translate(9 16)" fill="none" stroke="#F3F5FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 .65) skewY(-3)" stroke-width="1.65"><path d="M3.3 5.7 6 6.3M3.3 9 6 9.6M2.4 13h8.9M8.4 5v4q0 7.3-5 10.7M8 15l2.5 3.5M14.2 4.8 12.4 7l1.5 1q3.8 2.4 7.5 2.6M14.1 5.6h6q-1.5 3.1-7.7 5.3M12.5 13.5h8.9M17 11.7v7.8M14.7 16l-2.1 2.6M19.4 16l2.1 2.6"/></g></g>
+  <rect x="0" y="0" width="24" height="24" rx="5.45" fill="#F64040"/>
+  <g transform="translate(12 12) scale(0.93) translate(-12 -12)" stroke="#FFF" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 .65) skewY(-3)" stroke-width="1.65"><path d="M3.3 5.7 6 6.3M3.3 9 6 9.6M2.4 13h8.9M8.4 5v4q0 7.3-5 10.7M8 15l2.5 3.5M14.2 4.8 12.4 7l1.5 1q3.8 2.4 7.5 2.6M14.1 5.6h6q-1.5 3.1-7.7 5.3M12.5 13.5h8.9M17 11.7v7.8M14.7 16l-2.1 2.6M19.4 16l2.1 2.6"/></g></g>
 </svg>

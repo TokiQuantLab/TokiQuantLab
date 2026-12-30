@@ -7,11 +7,7 @@
 
 <p align="center"><strong>AI 与自动化 · 金融市场研究 · 科技产品体验</strong><br>AI &amp; Automation · Markets · Tech Reviews</p>
 
-<p>我是 <strong>TokiQuantLab（Toki 量化实验室）</strong> 的创建者，专业背景是网络工程。我曾在航空行业从事企业 IT 运维与安全运营，也在<strong>毕马威（KPMG）</strong>参与过网络安全咨询与企业级项目交付。</p>
-<p>评估一项技术时，我看重它能解决的业务问题，以及成本、收益与风险之间的取舍。研究金融市场时，我关注一个判断的依据，也关注哪些证据会让我改变判断。</p>
-
-<p>I founded <strong>TokiQuantLab</strong> to explore <strong>AI, finance and technology</strong>. My background spans network engineering, IT and security operations in aviation, and cybersecurity consulting and enterprise project delivery at <strong>KPMG</strong>.</p>
-<p>I weigh the business value of technology against its cost and risks. In financial markets, I pay attention to the evidence behind a view and what would change my mind.</p>
+<p align="center">我有网络工程背景，曾在航空业从事 IT 运维与安全运营，并在毕马威（KPMG）参与网络安全咨询项目。<br>My background includes network engineering, aviation IT and security operations, and cybersecurity consulting&nbsp;at&nbsp;KPMG.</p>
 
 <h2>Follow me / 关注我</h2>
 

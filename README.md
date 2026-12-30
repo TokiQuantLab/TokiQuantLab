@@ -3,11 +3,19 @@
   <img src="./assets/profile-hero.svg" alt="TokiQuantLab · Toki 量化实验室 — 探索 AI、金融与科技。Exploring AI, finance and technology." width="100%">
 </picture>
 
-<h1 align="center">👋 Hi, I’m Toki</h1>
+<h1 align="center">Toki</h1>
 
-<p align="center"><strong>AI 与自动化 · 金融市场研究 · 科技产品体验</strong><br>AI &amp; Automation · Markets · Tech Reviews</p>
+<p align="center">
+  <strong>TokiQuantLab 创始人</strong><br>
+  <strong>AI 产品开发者 · 金融市场研究者 · 科技博主</strong><br>
+  毕马威网络安全咨询 · 航空业 IT 与安全运营
+</p>
 
-<p align="center">我有网络工程背景，曾在航空业从事 IT 运维与安全运营，并在毕马威（KPMG）参与网络安全咨询项目。<br>My background includes network engineering, aviation IT and security operations, and cybersecurity consulting&nbsp;at&nbsp;KPMG.</p>
+<p align="center">
+  <strong>Founder of TokiQuantLab</strong><br>
+  AI Builder · Markets Analyst · Tech Creator<br>
+  KPMG Cybersecurity · Aviation IT &amp; SecOps
+</p>
 
 <h2>Follow me / 关注我</h2>
 

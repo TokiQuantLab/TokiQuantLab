@@ -5,8 +5,8 @@
 
 <h1>你好，我是 Toki</h1>
 
-<p>我在 <strong>TokiQuantLab（Toki 量化实验室）</strong> 探索 <strong>AI、金融与科技</strong>。平时我做视频，也研究市场。碰到重复又费时间的事，就写个工具，自己用顺手了再分享出来。</p>
-<p>Hi, I’m Toki. I started <strong>TokiQuantLab</strong> to explore <strong>AI, finance and technology</strong>. I make videos, study markets and share the tools I build to save time on both.</p>
+<p>我在 <strong>TokiQuantLab（Toki 量化实验室）</strong> 探索 <strong>AI、金融与科技</strong>。我关注人工智能在研究与创作中的应用、宏观经济对金融市场的影响，以及科技产品的设计与使用体验。</p>
+<p>I’m Toki, the creator of <strong>TokiQuantLab</strong>. I explore how AI supports research and content creation, how economic trends shape financial markets, and how product design affects the way people use technology.</p>
 
 <h2>Follow me / 关注我</h2>
 
@@ -38,9 +38,9 @@
 <h2>Focus / 关注方向</h2>
 
 <ul>
-  <li><strong>AI 与内容创作 / AI for creators</strong><br>我用 AI 智能体查资料，也用自己的声音和形象做数字人。这样改两句口播稿，就不用再架一次相机。<br>AI agents help me research my videos. With my digital avatar, I can change a line without filming another take.</li>
-  <li><strong>金融与市场 / Finance &amp; markets</strong><br>面对同一份通胀报告，黄金、原油和股指为什么会有不同反应？我会对照原始数据、新闻和行情找答案。<br>Why do gold, oil and stock indexes react differently to the same inflation report? I compare the headlines with the original data and price charts.</li>
-  <li><strong>科技产品体验 / Hands-on tech</strong><br>我喜欢带着具体任务试用新产品和开源软件，记录上手要多久、哪一步最省时间、哪里还不顺手。<br>I try new products and open-source software on real projects, then share what saved time and what got in the way.</li>
+  <li><strong>AI 与内容创作 | AI for Creators</strong><br>利用 AI 智能体检索和分析资料，结合语音合成与数字人技术制作视频。<br>I use AI agents for research and produce videos with synthetic speech and digital avatars.</li>
+  <li><strong>金融市场研究 | Financial Markets</strong><br>研究通胀与货币政策对各类资产价格的影响，开发市场分析与交易风控工具。<br>I study how inflation and monetary policy affect asset prices and build tools to analyze markets and manage risk.</li>
+  <li><strong>科技产品体验 | Technology Reviews</strong><br>在实际项目中评估科技产品与开源软件，关注产品设计、使用成本和适用范围。<br>I evaluate products and open-source software in real projects, focusing on design, cost and fit for the task.</li>
 </ul>
 
 <h2>Selected Work / 代表项目</h2>

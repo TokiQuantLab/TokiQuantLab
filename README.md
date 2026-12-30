@@ -1,12 +1,12 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/profile-hero-mobile.svg">
-  <img src="./assets/profile-hero.svg" alt="TokiQuantLab / Toki 量化实验室 — Exploring financial markets, AI and next-generation fintech. 探索金融市场、AI 与下一代金融科技。" width="100%">
+  <img src="./assets/profile-hero.svg" alt="TokiQuantLab · Toki 量化实验室 — 探索 AI、金融与科技。Exploring AI, finance and technology." width="100%">
 </picture>
 
-<h1>TokiQuantLab · Toki 量化实验室</h1>
+<h1>你好，我是 Toki</h1>
 
-<p>I'm <strong>Toki</strong>, the creator of <strong>TokiQuantLab</strong>. I publish tools and workflows for quantitative finance, financial market research, and MetaTrader 5 trading.</p>
-<p>我是 <strong>Toki</strong>，<strong>TokiQuantLab（Toki 量化实验室）</strong> 的创建者。我发布量化交易工具、金融市场研究与 AI 财经日报。</p>
+<p>我在 <strong>TokiQuantLab（Toki 量化实验室）</strong> 探索 <strong>AI、金融与科技</strong>。平时我做视频，也研究市场。碰到重复又费时间的事，就写个工具，自己用顺手了再分享出来。</p>
+<p>Hi, I’m Toki. I started <strong>TokiQuantLab</strong> to explore <strong>AI, finance and technology</strong>. I make videos, study markets and share the tools I build to save time on both.</p>
 
 <h2>Follow me / 关注我</h2>
 
@@ -38,12 +38,26 @@
 <h2>Focus / 关注方向</h2>
 
 <ul>
-  <li><strong>Markets &amp; Research / 市场与研究</strong><br>Macro, cross-asset relationships, and market data.<br>宏观变化、跨资产关系与市场数据。</li>
-  <li><strong>AI &amp; Quant / AI 与量化</strong><br>Research workflows, analytical tools, and trading experiments.<br>研究工作流程、分析工具与交易实践。</li>
-  <li><strong>FinTech &amp; On-chain Finance / 金融科技与链上金融</strong><br>Products, infrastructure, and emerging financial applications.<br>产品、基础设施与新金融应用。</li>
+  <li><strong>AI 与内容创作 / AI for creators</strong><br>我用 AI 智能体查资料，也用自己的声音和形象做数字人。这样改两句口播稿，就不用再架一次相机。<br>AI agents help me research my videos. With my digital avatar, I can change a line without filming another take.</li>
+  <li><strong>金融与市场 / Finance &amp; markets</strong><br>面对同一份通胀报告，黄金、原油和股指为什么会有不同反应？我会对照原始数据、新闻和行情找答案。<br>Why do gold, oil and stock indexes react differently to the same inflation report? I compare the headlines with the original data and price charts.</li>
+  <li><strong>科技产品体验 / Hands-on tech</strong><br>我喜欢带着具体任务试用新产品和开源软件，记录上手要多久、哪一步最省时间、哪里还不顺手。<br>I try new products and open-source software on real projects, then share what saved time and what got in the way.</li>
 </ul>
 
 <h2>Selected Work / 代表项目</h2>
+
+<a href="https://github.com/TokiQuantLab/toki-digital-human" aria-label="Open Toki Digital Human Studio / 查看 Toki 数字人工作室">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/digital-human-mobile.svg">
+    <img src="./assets/digital-human.svg" alt="Toki Digital Human Studio / 数字人工作室 — 使用示例档案的创作工作台，选择声音和数字人后输入口播文稿。Studio preview with sample profiles." width="100%">
+  </picture>
+</a>
+
+<h3><a href="https://github.com/TokiQuantLab/toki-digital-human">Toki Digital Human Studio / 数字人工作室</a></h3>
+
+<p>保存一段录音和一段出镜视频，换一篇文稿就能在本地生成 WAV 配音或口型同步的 MP4 视频。</p>
+<p>Record a voice sample and a short video once. Turn new scripts into WAV narration or lip-synced MP4 videos on your own workstation.</p>
+
+<p><code>VoxCPM2</code> · <code>HeyGem</code> · <code>Python</code></p>
 
 <a href="https://github.com/TokiQuantLab/toki-finance-daily" aria-label="Open Toki Finance Daily / 查看财经日报项目">
   <picture>
@@ -54,10 +68,10 @@
 
 <h3><a href="https://github.com/TokiQuantLab/toki-finance-daily">Toki Finance Daily / 财经日报</a></h3>
 
-<p><a href="https://daily.tokiquantlab.com/">Read the live daily / 阅读在线日报</a></p>
+<p>用 AI 和 Python 整理财经新闻、经济日历和市场数据，生成一张中文日报长图和一份附有来源链接的在线日报。</p>
+<p>This open-source workflow uses AI and Python to turn financial news, calendar events and market data into a daily poster in Chinese and a web edition with links to the sources.</p>
 
-<p>An open-source AI financial daily briefing workflow. Agent Skills and Python turn financial news, economic calendars, and market data into Chinese daily posters and a research website.</p>
-<p>开源 AI 财经日报项目。结合 Agent Skills 与 Python，整理财经新闻、财经日历和市场数据，生成中文日报长图与完整研究网页。</p>
+<p><a href="https://daily.tokiquantlab.com/">Read the live daily / 阅读在线日报</a></p>
 
 <p><code>Python</code> · <code>Agent Skills</code> · <code>HTML/CSS</code></p>
 
@@ -70,24 +84,10 @@
 
 <h3><a href="https://github.com/TokiQuantLab/toki-mt5-trading-assistant">TokiQuantLab EA / MT5 交易助手</a></h3>
 
-<p>An MT5 workspace for charting, batch order entry, hedging, and position management. Download the demo edition from GitHub Releases to try it on an MT5 hedging demo account.</p>
-<p>在 MT5 图表上使用指标和绘图工具，按价格区间分批挂单，集中管理仓位、锁仓和风控。GitHub Releases 提供对冲模式模拟账户体验版。</p>
+<p>在 MT5 图表上画出价格区间，提交前核对每笔挂单的价格、手数和预计风险。体验版仅支持对冲模式模拟账户。</p>
+<p>Mark a price range on an MT5 chart and review order prices, lot sizes and estimated risk before submitting. The demo edition works only on MT5 hedging demo accounts.</p>
 
 <p><code>MetaTrader 5</code> · <code>Expert Advisor</code> · <code>Demo Edition</code></p>
-
-<a href="https://github.com/TokiQuantLab/toki-digital-human" aria-label="Open Toki Digital Human Studio / 查看 Toki 数字人工作室">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/digital-human-mobile.svg">
-    <img src="./assets/digital-human.svg" alt="Toki Digital Human Studio / 数字人工作室 — 使用示例档案的创作工作台，选择声音和数字人后输入口播文稿。Studio preview with sample profiles." width="100%">
-  </picture>
-</a>
-
-<h3><a href="https://github.com/TokiQuantLab/toki-digital-human">Toki Digital Human Studio / 数字人工作室</a></h3>
-
-<p>Record a voice sample and a short video once. Reuse them on your own workstation to turn new scripts into WAV narration or lip-synced MP4 videos.</p>
-<p>保存一段录音和出镜视频，换一篇文稿就能在本地生成 WAV 配音或口型同步的 MP4 口播视频。</p>
-
-<p><code>VoxCPM2</code> · <code>HeyGem</code> · <code>Python</code></p>
 
 <h2>Business Collaborations &amp; Suitable Job Opportunities / 商务合作 &amp; 合适的工作机会</h2>
 

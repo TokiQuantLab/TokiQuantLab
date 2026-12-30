@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="56" viewBox="0 0 42 56">
+  <title>TikTok</title>
+  <path fill="#0A0C18" d="M0 0h42v56H0z"/>
+  <path stroke="#101321" fill="none" stroke-width=".55" d="M.3 0v56M0 36.25h42"/>
+  <g transform="translate(9 16)" fill="none" stroke="#F3F5FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path fill="#F3F5FF" stroke="none" d="M13.8 2h3.7c.3 2.9 2.3 5 5 5.2v3.6c-1.8-.1-3.5-.65-5-1.75v6.5A6.7 6.7 0 1 1 10.9 8.9v3.7a3.02 3.02 0 1 0 2.9 3Z" transform="translate(-1 0)"/></g>
+</svg>

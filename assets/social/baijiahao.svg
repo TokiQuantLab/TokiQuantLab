@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="56" viewBox="0 0 42 56">
+  <title>Baijiahao · 百家号</title>
+  <path fill="#0A0C18" d="M0 0h42v56H0z"/>
+  <path stroke="#101321" fill="none" stroke-width=".55" d="M.3 0v56M0 36.25h42"/>
+  <g transform="translate(9 16)" fill="none" stroke="#F3F5FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="3.35"><path d="M4.7 4h12.6M15 10a6 6 0 1 0-.1 9.1"/></g><path d="M18.6 11.4q.7 2.7 3.4 3.1-2.7.65-3.4 3.35-.9-2.7-3.5-3.35 2.6-.4 3.5-3.1ZM20.3 8.3l.68 1.1 1.2.45-1.2.5-.68 1.2-.6-1.2-1.2-.5 1.2-.45Z" stroke="none" fill="#F3F5FF"/></g>
+</svg>

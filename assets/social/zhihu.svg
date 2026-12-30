@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="56" viewBox="0 0 42 56">
+  <title>Zhihu · 知乎</title>
+  <path fill="#0A0C18" d="M0 0h42v56H0z"/>
+  <path stroke="#101321" fill="none" stroke-width=".55" d="M.3 0v56M0 36.25h42"/>
+  <g transform="translate(9 16)" fill="none" stroke="#F3F5FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 3.9 3 8M4.4 6h6.1M7.4 6v5c0 4-1.7 7-4.6 9M2.8 11.6h8.4M7.6 14.2 11 18.1M13.7 6h6.9v12.4h-2.8l-2.1 2v-2h-2Z"/></g>
+</svg>

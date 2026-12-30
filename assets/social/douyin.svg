@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="42" height="56" viewBox="0 0 42 56">
+  <title>Douyin · 抖音</title>
+  <path fill="#0A0C18" d="M0 0h42v56H0z"/>
+  <path stroke="#101321" fill="none" stroke-width=".55" d="M.3 0v56M0 36.25h42"/>
+  <g transform="translate(9 16)" fill="none" stroke="#F3F5FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v12a4 4 0 1 1-4-4M14 3c0 4 3 6 6 6"/><path d="M3 8h3M4.5 6.5v3"/></g>
+</svg>
